@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Astro Dodger (TypeScript)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    html, body { height: 100%; margin: 0; background:#0a0a0a; color:#ddd; font-family: system-ui, sans-serif; }
+    #wrap { display:grid; place-items:center; height:100%; }
+    canvas { background:#111; border:1px solid #333; width: min(90vw, 720px); height: min(70vh, 480px); }
+    .hud { position: fixed; top: 10px; left: 50%; transform: translateX(-50%); font-weight: 600; letter-spacing: .5px; }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="640"></canvas>
+    <div class="hud" id="hud"></div>
+  </div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
